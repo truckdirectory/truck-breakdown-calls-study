@@ -1,0 +1,37 @@
+problem_category,urgency,service_requests,share_pct,share_base
+Engine and mechanical,Needs help right away (vehicle down now),342,90.2,379
+Engine and mechanical,Planned or later service,37,9.8,379
+Engine and mechanical,Not clear,211,,
+Tires,Needs help right away (vehicle down now),198,93.8,211
+Tires,Planned or later service,13,6.2,211
+Tires,Not clear,217,,
+Air system and brakes,Needs help right away (vehicle down now),137,99.3,138
+Air system and brakes,Planned or later service,<10,,138
+Air system and brakes,Not clear,<10,,
+Electrical and batteries,Needs help right away (vehicle down now),101,91.8,110
+Electrical and batteries,Planned or later service,<10,,110
+Electrical and batteries,Not clear,<10,,
+Reefer unit,Needs help right away (vehicle down now),55,83.3,66
+Reefer unit,Planned or later service,11,16.7,66
+Reefer unit,Not clear,72,,
+"Trailer body, doors, lights and suspension",Needs help right away (vehicle down now),<10,,37
+"Trailer body, doors, lights and suspension",Planned or later service,<10,,37
+"Trailer body, doors, lights and suspension",Not clear,55,,
+Towing or recovery,Needs help right away (vehicle down now),48,94.1,51
+Towing or recovery,Planned or later service,<10,,51
+Towing or recovery,Not clear,<10,,
+DOT inspection,Needs help right away (vehicle down now),<10,,53
+DOT inspection,Planned or later service,53,100.0,53
+DOT inspection,Not clear,<10,,
+Fuel delivery,Needs help right away (vehicle down now),16,94.1,17
+Fuel delivery,Planned or later service,<10,,17
+Fuel delivery,Not clear,<10,,
+Lockout,Needs help right away (vehicle down now),<10,,<10
+Lockout,Planned or later service,<10,,<10
+Lockout,Not clear,<10,,
+Parts only,Needs help right away (vehicle down now),<10,,<10
+Parts only,Planned or later service,<10,,<10
+Parts only,Not clear,<10,,
+Other or unclear,Needs help right away (vehicle down now),<10,,16
+Other or unclear,Planned or later service,<10,,16
+Other or unclear,Not clear,137,,

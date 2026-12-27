@@ -1,0 +1,5 @@
+time_of_day_et,day_type_et,service_requests,share_pct,share_base
+Day (06:00-19:59 ET),Weekday (Mon-Fri ET),1200,62.2,1930
+Day (06:00-19:59 ET),Weekend (Sat-Sun ET),316,16.4,1930
+Night (20:00-05:59 ET),Weekday (Mon-Fri ET),308,16.0,1930
+Night (20:00-05:59 ET),Weekend (Sat-Sun ET),106,5.5,1930

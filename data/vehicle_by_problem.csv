@@ -1,0 +1,109 @@
+vehicle_type,problem_category,service_requests,share_pct,share_base
+Semi truck / tractor,Engine and mechanical,355,44.7,794
+Semi truck / tractor,Tires,123,15.5,794
+Semi truck / tractor,Air system and brakes,131,16.5,794
+Semi truck / tractor,Electrical and batteries,98,12.3,794
+Semi truck / tractor,Reefer unit,25,3.1,794
+Semi truck / tractor,"Trailer body, doors, lights and suspension",12,1.5,794
+Semi truck / tractor,Towing or recovery,31,3.9,794
+Semi truck / tractor,DOT inspection,<10,,794
+Semi truck / tractor,Fuel delivery,12,1.5,794
+Semi truck / tractor,Lockout,<10,,794
+Semi truck / tractor,Parts only,<10,,794
+Semi truck / tractor,Other or unclear,<10,,
+Trailer only (no tractor in the job),Engine and mechanical,<10,,270
+Trailer only (no tractor in the job),Tires,101,37.4,270
+Trailer only (no tractor in the job),Air system and brakes,27,10.0,270
+Trailer only (no tractor in the job),Electrical and batteries,11,4.1,270
+Trailer only (no tractor in the job),Reefer unit,60,22.2,270
+Trailer only (no tractor in the job),"Trailer body, doors, lights and suspension",62,23.0,270
+Trailer only (no tractor in the job),Towing or recovery,<10,,270
+Trailer only (no tractor in the job),DOT inspection,<10,,270
+Trailer only (no tractor in the job),Fuel delivery,<10,,270
+Trailer only (no tractor in the job),Lockout,<10,,270
+Trailer only (no tractor in the job),Parts only,<10,,270
+Trailer only (no tractor in the job),Other or unclear,<10,,
+Straight or box truck,Engine and mechanical,87,46.3,188
+Straight or box truck,Tires,50,26.6,188
+Straight or box truck,Air system and brakes,<10,,188
+Straight or box truck,Electrical and batteries,12,6.4,188
+Straight or box truck,Reefer unit,<10,,188
+Straight or box truck,"Trailer body, doors, lights and suspension",<10,,188
+Straight or box truck,Towing or recovery,<10,,188
+Straight or box truck,DOT inspection,11,5.9,188
+Straight or box truck,Fuel delivery,<10,,188
+Straight or box truck,Lockout,<10,,188
+Straight or box truck,Parts only,<10,,188
+Straight or box truck,Other or unclear,<10,,
+Pickup or van,Engine and mechanical,29,39.2,74
+Pickup or van,Tires,15,20.3,74
+Pickup or van,Air system and brakes,<10,,74
+Pickup or van,Electrical and batteries,<10,,74
+Pickup or van,Reefer unit,<10,,74
+Pickup or van,"Trailer body, doors, lights and suspension",<10,,74
+Pickup or van,Towing or recovery,<10,,74
+Pickup or van,DOT inspection,11,14.9,74
+Pickup or van,Fuel delivery,<10,,74
+Pickup or van,Lockout,<10,,74
+Pickup or van,Parts only,<10,,74
+Pickup or van,Other or unclear,<10,,
+Other equipment,Engine and mechanical,19,30.2,63
+Other equipment,Tires,<10,,63
+Other equipment,Air system and brakes,<10,,63
+Other equipment,Electrical and batteries,<10,,63
+Other equipment,Reefer unit,27,42.9,63
+Other equipment,"Trailer body, doors, lights and suspension",<10,,63
+Other equipment,Towing or recovery,<10,,63
+Other equipment,DOT inspection,<10,,63
+Other equipment,Fuel delivery,<10,,63
+Other equipment,Lockout,<10,,63
+Other equipment,Parts only,<10,,63
+Other equipment,Other or unclear,<10,,
+Car or SUV,Engine and mechanical,<10,,52
+Car or SUV,Tires,27,51.9,52
+Car or SUV,Air system and brakes,<10,,52
+Car or SUV,Electrical and batteries,<10,,52
+Car or SUV,Reefer unit,<10,,52
+Car or SUV,"Trailer body, doors, lights and suspension",<10,,52
+Car or SUV,Towing or recovery,13,25.0,52
+Car or SUV,DOT inspection,<10,,52
+Car or SUV,Fuel delivery,<10,,52
+Car or SUV,Lockout,<10,,52
+Car or SUV,Parts only,<10,,52
+Car or SUV,Other or unclear,11,,
+RV or motorhome,Engine and mechanical,10,47.6,21
+RV or motorhome,Tires,<10,,21
+RV or motorhome,Air system and brakes,<10,,21
+RV or motorhome,Electrical and batteries,<10,,21
+RV or motorhome,Reefer unit,<10,,21
+RV or motorhome,"Trailer body, doors, lights and suspension",<10,,21
+RV or motorhome,Towing or recovery,<10,,21
+RV or motorhome,DOT inspection,<10,,21
+RV or motorhome,Fuel delivery,<10,,21
+RV or motorhome,Lockout,<10,,21
+RV or motorhome,Parts only,<10,,21
+RV or motorhome,Other or unclear,<10,,
+Bus or coach,Engine and mechanical,<10,,11
+Bus or coach,Tires,<10,,11
+Bus or coach,Air system and brakes,<10,,11
+Bus or coach,Electrical and batteries,<10,,11
+Bus or coach,Reefer unit,<10,,11
+Bus or coach,"Trailer body, doors, lights and suspension",<10,,11
+Bus or coach,Towing or recovery,<10,,11
+Bus or coach,DOT inspection,<10,,11
+Bus or coach,Fuel delivery,<10,,11
+Bus or coach,Lockout,<10,,11
+Bus or coach,Parts only,<10,,11
+Bus or coach,Other or unclear,<10,,
+Not stated,Engine and mechanical,77,25.3,304
+Not stated,Tires,102,33.6,304
+Not stated,Air system and brakes,31,10.2,304
+Not stated,Electrical and batteries,26,8.6,304
+Not stated,Reefer unit,23,7.6,304
+Not stated,"Trailer body, doors, lights and suspension",<10,,304
+Not stated,Towing or recovery,13,4.3,304
+Not stated,DOT inspection,17,5.6,304
+Not stated,Fuel delivery,<10,,304
+Not stated,Lockout,<10,,304
+Not stated,Parts only,<10,,304
+Not stated,Other or unclear,122,,

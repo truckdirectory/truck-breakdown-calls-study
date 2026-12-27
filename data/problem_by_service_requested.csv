@@ -1,0 +1,61 @@
+problem_category,service_requested,service_requests,share_pct,share_base
+Engine and mechanical,Repair at the vehicle (mobile mechanic or tire service),394,84.9,464
+Engine and mechanical,Other,<10,,464
+Engine and mechanical,Tow,<10,,464
+Engine and mechanical,Tow or repair (both asked / undecided),33,7.1,464
+Engine and mechanical,Not clear,126,,
+Tires,Repair at the vehicle (mobile mechanic or tire service),366,96.1,381
+Tires,Other,13,3.4,381
+Tires,Tow,<10,,381
+Tires,Tow or repair (both asked / undecided),<10,,381
+Tires,Not clear,47,,
+Air system and brakes,Repair at the vehicle (mobile mechanic or tire service),180,96.8,186
+Air system and brakes,Other,<10,,186
+Air system and brakes,Tow,<10,,186
+Air system and brakes,Tow or repair (both asked / undecided),<10,,186
+Air system and brakes,Not clear,19,,
+Electrical and batteries,Repair at the vehicle (mobile mechanic or tire service),127,94.8,134
+Electrical and batteries,Other,<10,,134
+Electrical and batteries,Tow,<10,,134
+Electrical and batteries,Tow or repair (both asked / undecided),<10,,134
+Electrical and batteries,Not clear,25,,
+Reefer unit,Repair at the vehicle (mobile mechanic or tire service),110,93.2,118
+Reefer unit,Other,<10,,118
+Reefer unit,Tow,<10,,118
+Reefer unit,Tow or repair (both asked / undecided),<10,,118
+Reefer unit,Not clear,20,,
+"Trailer body, doors, lights and suspension",Repair at the vehicle (mobile mechanic or tire service),69,90.8,76
+"Trailer body, doors, lights and suspension",Other,<10,,76
+"Trailer body, doors, lights and suspension",Tow,<10,,76
+"Trailer body, doors, lights and suspension",Tow or repair (both asked / undecided),<10,,76
+"Trailer body, doors, lights and suspension",Not clear,16,,
+Towing or recovery,Repair at the vehicle (mobile mechanic or tire service),<10,,76
+Towing or recovery,Other,<10,,76
+Towing or recovery,Tow,62,81.6,76
+Towing or recovery,Tow or repair (both asked / undecided),12,15.8,76
+Towing or recovery,Not clear,<10,,
+DOT inspection,Repair at the vehicle (mobile mechanic or tire service),<10,,53
+DOT inspection,Other,52,98.1,53
+DOT inspection,Tow,<10,,53
+DOT inspection,Tow or repair (both asked / undecided),<10,,53
+DOT inspection,Not clear,<10,,
+Fuel delivery,Repair at the vehicle (mobile mechanic or tire service),11,64.7,17
+Fuel delivery,Other,<10,,17
+Fuel delivery,Tow,<10,,17
+Fuel delivery,Tow or repair (both asked / undecided),<10,,17
+Fuel delivery,Not clear,<10,,
+Lockout,Repair at the vehicle (mobile mechanic or tire service),<10,,<10
+Lockout,Other,<10,,<10
+Lockout,Tow,<10,,<10
+Lockout,Tow or repair (both asked / undecided),<10,,<10
+Lockout,Not clear,<10,,
+Parts only,Repair at the vehicle (mobile mechanic or tire service),<10,,<10
+Parts only,Other,<10,,<10
+Parts only,Tow,<10,,<10
+Parts only,Tow or repair (both asked / undecided),<10,,<10
+Parts only,Not clear,<10,,
+Other or unclear,Repair at the vehicle (mobile mechanic or tire service),<10,,26
+Other or unclear,Other,17,65.4,26
+Other or unclear,Tow,<10,,26
+Other or unclear,Tow or repair (both asked / undecided),<10,,26
+Other or unclear,Not clear,127,,

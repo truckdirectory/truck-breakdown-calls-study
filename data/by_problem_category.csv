@@ -1,0 +1,13 @@
+problem_category,service_requests,share_pct,share_base
+Engine and mechanical,590,33.2,1777
+Tires,428,24.1,1777
+Air system and brakes,205,11.5,1777
+Electrical and batteries,159,8.9,1777
+Reefer unit,138,7.8,1777
+"Trailer body, doors, lights and suspension",92,5.2,1777
+Towing or recovery,81,4.6,1777
+DOT inspection,54,3.0,1777
+Fuel delivery,21,1.2,1777
+Lockout,<10,,1777
+Parts only,<10,,1777
+Other or unclear,153,,

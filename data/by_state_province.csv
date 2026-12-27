@@ -1,0 +1,60 @@
+code,name,country,service_requests,share_pct,share_base
+CA,California,US,91,7.8,1164
+TX,Texas,US,85,7.3,1164
+NY,New York,US,49,4.2,1164
+IN,Indiana,US,45,3.9,1164
+FL,Florida,US,42,3.6,1164
+NC,North Carolina,US,41,3.5,1164
+AZ,Arizona,US,38,3.3,1164
+VA,Virginia,US,38,3.3,1164
+WI,Wisconsin,US,37,3.2,1164
+NM,New Mexico,US,35,3.0,1164
+MN,Minnesota,US,30,2.6,1164
+OH,Ohio,US,30,2.6,1164
+SC,South Carolina,US,27,2.3,1164
+AL,Alabama,US,26,2.2,1164
+IA,Iowa,US,26,2.2,1164
+MO,Missouri,US,25,2.1,1164
+MT,Montana,US,25,2.1,1164
+NV,Nevada,US,24,2.1,1164
+LA,Louisiana,US,23,2.0,1164
+GA,Georgia,US,22,1.9,1164
+NJ,New Jersey,US,22,1.9,1164
+PA,Pennsylvania,US,22,1.9,1164
+ND,North Dakota,US,21,1.8,1164
+MI,Michigan,US,20,1.7,1164
+OK,Oklahoma,US,18,1.5,1164
+CO,Colorado,US,17,1.5,1164
+IL,Illinois,US,17,1.5,1164
+KS,Kansas,US,17,1.5,1164
+NE,Nebraska,US,17,1.5,1164
+ON,Ontario,Canada,17,1.5,1164
+UT,Utah,US,17,1.5,1164
+TN,Tennessee,US,15,1.3,1164
+AR,Arkansas,US,14,1.2,1164
+SD,South Dakota,US,14,1.2,1164
+WA,Washington,US,14,1.2,1164
+KY,Kentucky,US,13,1.1,1164
+MA,Massachusetts,US,13,1.1,1164
+MD,Maryland,US,12,1.0,1164
+MS,Mississippi,US,12,1.0,1164
+WY,Wyoming,US,10,0.9,1164
+SK,Saskatchewan,Canada,<10,,1164
+CT,Connecticut,US,<10,,1164
+AB,Alberta,Canada,<10,,1164
+BC,British Columbia,Canada,<10,,1164
+DE,Delaware,US,<10,,1164
+OR,Oregon,US,<10,,1164
+RI,Rhode Island,US,<10,,1164
+WV,West Virginia,US,<10,,1164
+NH,New Hampshire,US,<10,,1164
+QC,Quebec,Canada,<10,,1164
+ID,Idaho,US,<10,,1164
+ME,Maine,US,<10,,1164
+VT,Vermont,US,<10,,1164
+MB,Manitoba,Canada,<10,,1164
+NS,Nova Scotia,Canada,<10,,1164
+YT,Yukon,Canada,<10,,1164
+NB,New Brunswick,Canada,<10,,1164
+NL,Newfoundland and Labrador,Canada,<10,,1164
+,Not stated,,766,,

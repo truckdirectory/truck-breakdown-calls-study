@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+title: "Truck Breakdown Calls Study 2026"
+message: "If you use this data, please cite it and link to https://truckrepairdirectory.com/"
+type: dataset
+authors:
+  - name: "Truck Repair Directory"
+    website: "https://truckrepairdirectory.com/"
+license: CC-BY-4.0
+url: "https://truckrepairdirectory.com/"
+repository-code: "https://github.com/truckdirectory/truck-breakdown-calls-study"
+date-released: 2026-12-26
+keywords: [trucking, roadside assistance, heavy-duty truck, breakdown statistics, dispatch, truck repair]

@@ -1,0 +1,13 @@
+metric,count,share_pct,share_base
+Service requests in the study,1930,,
+Calls behind those requests (repeat calls merged),2210,,
+Requests where the vehicle needed help right away,944,87.2,1083
+Requests where the problem was on a trailer,392,33.1,1183
+Requests asking for repair at the vehicle (not a tow),1268,82.5,1537
+Requests asking for a tow,71,4.6,1537
+Requests for a semi truck / tractor,799,53.1,1504
+Requests made by the driver,941,60.4,1557
+Requests with a vehicle that would not start or crank,190,9.8,1930
+Requests at night (20:00-05:59 ET),414,21.5,1930
+Requests on a weekend (Saturday or Sunday ET),422,21.9,1930
+Vehicle on a highway or roadside,568,53.9,1054

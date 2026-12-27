@@ -1,0 +1,10 @@
+vehicle_type,service_requests,share_pct,share_base
+Semi truck / tractor,799,53.1,1504
+Trailer only (no tractor in the job),271,18.0,1504
+Straight or box truck,192,12.8,1504
+Pickup or van,79,5.3,1504
+Other equipment,66,4.4,1504
+Car or SUV,63,4.2,1504
+RV or motorhome,23,1.5,1504
+Bus or coach,11,0.7,1504
+Not stated,426,,
